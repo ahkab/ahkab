@@ -279,7 +279,7 @@ def print_symbolic_results(x):
 
     """
     keys = list(x.keys())
-    keys.sort(lambda x, y: cmp(str(x), str(y)))
+    keys.sort(key=str)
     for key in keys:
         print(str(key) + "\t = " + str(x[key]))
 
@@ -299,7 +299,7 @@ def print_symbolic_transfer_functions(x):
         expressions of the singularities.
     """
     keys = list(x.keys())
-    keys.sort(lambda x, y: cmp(str(x), str(y)))
+    keys.sort(key=str)
     for key in keys:
         print(str(key) + " = " + str(x[key]['gain']))
         print('\tDC: ' + str(x[key]['gain0']))
